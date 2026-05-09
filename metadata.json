@@ -1,0 +1,12 @@
+{
+  "name": "GeoTrack SaaS",
+  "description": "Plataforma SaaS de rastreamento GPS em tempo real com geofencing, alertas e gestão de frotas.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Real-time Tracking",
+    "Geofencing",
+    "Fleet Management"
+  ]
+}
